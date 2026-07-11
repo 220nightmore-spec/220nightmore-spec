@@ -12,6 +12,8 @@ The deliverable is a tested git patch or pull request, a short root-cause note,
 and the exact validation I ran. One revision is included. If the task is larger
 than the $5 scope, I will say so before starting paid work.
 
+[Open a $5 micro-fix request](https://github.com/220nightmore-spec/220nightmore-spec/issues/new?template=micro-fix.yml)
+
 ## Documentation
 
 - README and quickstart repairs
@@ -39,7 +41,8 @@ delivery scope.
 For a public repository or non-sensitive task, email
 [220nightmore@gmail.com](mailto:220nightmore@gmail.com) with the source link,
 requested output, deadline, and budget. You can also open a public
-[documentation request](https://github.com/220nightmore-spec/small-docs-and-technical-writing/issues/new?template=request-docs-work.md)
+[micro-fix request](https://github.com/220nightmore-spec/220nightmore-spec/issues/new?template=micro-fix.yml),
+[documentation request](https://github.com/220nightmore-spec/small-docs-and-technical-writing/issues/new?template=request-docs-work.md),
 or [creative-service request](https://github.com/220nightmore-spec/fast-turnaround-creative-services/issues/new?template=service-request.yml).
 
 Payment can be made by PayPal after the scope and acceptance criteria are agreed

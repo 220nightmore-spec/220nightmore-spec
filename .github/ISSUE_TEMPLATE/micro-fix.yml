@@ -1,0 +1,54 @@
+name: Request a $5 micro fix
+description: Propose one small, reproducible software bug, failing test, or configuration issue.
+title: "[Micro fix] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form only for public repositories or non-sensitive minimal examples. Do not include passwords, tokens, private keys, payment details, customer data, or production credentials.
+  - type: input
+    id: source
+    attributes:
+      label: Public source or issue link
+      description: Link to the repository, issue, or minimal reproducible example.
+      placeholder: https://github.com/owner/repository/issues/123
+    validations:
+      required: true
+  - type: input
+    id: stack
+    attributes:
+      label: Language or framework
+      placeholder: Python, TypeScript, React, GitHub Actions, or other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Reproduction and current behavior
+      description: Include the shortest safe steps that reproduce the problem and the exact error text.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result and acceptance criteria
+      description: State what must pass or change for the $5 fix to be accepted.
+    validations:
+      required: true
+  - type: input
+    id: deadline
+    attributes:
+      label: Deadline
+      description: Include your time zone. Typical turnaround starts after written scope acceptance.
+      placeholder: 2026-07-15 17:00 UTC
+    validations:
+      required: true
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope confirmation
+      options:
+        - label: This request contains no secrets, private customer data, or production-account access.
+          required: true
+        - label: I understand that work starts only after scope, price, deadline, and acceptance criteria are agreed in writing.
+          required: true
